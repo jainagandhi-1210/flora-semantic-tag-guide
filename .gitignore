@@ -6,4 +6,4 @@ dist
 .tmp
 .env
 .env.*
-.npmrc
+.npmrc.local
